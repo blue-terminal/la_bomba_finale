@@ -1,26 +1,30 @@
-# Security Policy
+# Politica di sicurezza
 
-## Supported Versions
+## Versione supportata
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+Utilizza questa sezione per comunicare tutte le persone quali versioni del tuo progetto sono
+efficacemente supportato con aggiornamenti di sicurezza.
 
-| Version|   Supported        |
-| -----  |     ----          |
-|full version|      2024-2025      |
-| 10.x |  :white_check_mark:     |
+| Versione|   Supportato        |
+| ----- | ---- |
+|versione completa|      2026-2027      |
+| 12.1  |        ⏲️    |
+| 11.8  |        ⏲️    |
+| 11.1  |        ⏲️    |
+|versione completa|      2024-2025      |
+| 10.1 |  :white_check_mark:     |
 |  BETA  |     2023-2024      | 
 | 7.8.x  |        ❗    |
-| 5.4.x  | :exclamation:  |
-| 5.1.x  | :exclamation:      |
-| alpha  |     2021-2022       | 
+| 5.4.x  | :esclamazione:  |
+| 5.1.x  | :esclamazione:      |
+| alfa  |     2021-2022       | 
 | 5.0.x  |       :x:            |
 | 4.0.x  |         🛑           |
 | 4.0.x  | :x:                 |
 
-## Reporting a Vulnerability 
+## Segnalazione di una vulnerabilità 
 
-Use this section to tell people how to report a vulnerability.
+Utilizzo questa sezione per spiegare agli usi venire separati una vulnerabilità.
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
+Dì loro colomba andare, con quale frequenza possono aspettarsi di risovere un aggiornamento su un
+vulnerabilità separata, cosa aspettarsi se la vulnerabilità viene accettata o
